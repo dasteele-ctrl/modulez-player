@@ -2,7 +2,15 @@
 
 Modulez Player is a Linux music player for tracker modules, chiptunes, MIDI and other audio formats. This repository hosts the [official website](https://dasteele-ctrl.github.io/modulez-player/).
 
-## Modulez Player 2.1
+## What's new in 2.2
+
+The Linux AppImage now includes **Cream of the Crop**, a collection of **9,795 MilkDrop presets in 184 folders**. The presets work offline.
+
+Open **Visualizer**, set **Engine** to **projectM / MilkDrop**, then choose a **Collection** folder and a **Preset**. Select **Starter and imported presets** to return to your own library. The desktop update works with **Modulez Remote 2.1** on Android.
+
+[Download the 2.2 Linux AppImage](https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.2/Modulez-Player-v2.2-x86_64.AppImage) · [2.2 release notes](https://github.com/dasteele-ctrl/xmp-module-player/releases/tag/v2.2)
+
+## Earlier release · Modulez Player 2.1
 
 Version 2.1 refocuses the desktop player on music and removes the dedicated video window. Open a video file to hear its soundtrack through the normal playback, volume and mute controls.
 
