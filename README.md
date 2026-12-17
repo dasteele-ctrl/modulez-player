@@ -1,3 +1,23 @@
+<!-- modulez-2.4-website -->
+
+## What's new in 2.4
+
+- Album artwork and refined player interface.
+- Integrated feedback.
+- Android music streaming.
+- Modulez TV 1.0 with local visualizations.
+- Cream of the Crop preset collection.
+
+### Downloads
+
+- [Linux Player 2.4](https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.4/Modulez-Player-v2.4-x86_64.AppImage)
+- [Android Remote 2.4](https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.4/Modulez-Remote-2.4.apk)
+- [Android TV 1.0](https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.4/Modulez-TV-1.0.apk)
+- [Complete Package](https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.4/Modulez-2.4-Complete.zip)
+- [Release notes and source packages](https://github.com/dasteele-ctrl/xmp-module-player/releases/tag/v2.4)
+
+---
+
 # Modulez Player
 
 Modulez Player is a Linux music player for tracker modules, chiptunes, MIDI and other audio formats. This repository hosts the [official website](https://dasteele-ctrl.github.io/modulez-player/).
