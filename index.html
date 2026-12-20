@@ -35,6 +35,14 @@
     .shot-frame { position:relative; max-width:980px; margin:60px auto 0; padding:10px; border:1px solid #51756e; border-radius:19px; background:#223338; box-shadow:0 28px 90px #0008,0 0 70px #72d6bd15; }
     .shot { width:100%; overflow:hidden; border-radius:10px; background:linear-gradient(135deg,#31454a,#111b1e); }
     .shot img { width:100%; height:auto; display:block; object-fit:cover; object-position:top; }
+    .shot-frame { max-width:924px; }
+    .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; align-items:start; }
+    .gallery figure { margin:0; padding:12px; border:1px solid #ffffff1c; border-radius:15px; background:#19272a; }
+    .gallery a { display:flex; justify-content:center; align-items:center; background:#101719; border-radius:8px; overflow:hidden; }
+    .gallery img { display:block; max-width:100%; width:auto; height:auto; }
+    .gallery .gallery-phone img { max-height:460px; object-fit:contain; }
+    .gallery figcaption { padding:10px 4px 2px; color:var(--muted); font-size:.95rem; }
+    @media(max-width:680px) { .gallery { grid-template-columns:1fr; } .navlinks a[href="#features"] { display:none; } }
     .shot-caption { margin:12px 0 0; color:var(--muted); font-size:.88rem; }
     .shot-placeholder { display:none; min-height:300px; padding:60px 25px; align-items:center; justify-content:center; flex-direction:column; text-align:center; gap:10px; }
     .shot-placeholder strong { font-size:2rem; color:var(--mint); }
@@ -64,7 +72,7 @@
 <body>
   <header><nav class="wrap" aria-label="Main navigation">
     <a class="brand" href="#top">MODULEZ<span> PLAYER</span></a>
-    <div class="navlinks"><a href="#features">Features</a><a href="https://github.com/dasteele-ctrl/xmp-module-player">Source code</a><a href="#download">Download</a></div>
+    <div class="navlinks"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="https://github.com/dasteele-ctrl/xmp-module-player">Source code</a><a href="#download">Download</a></div>
   </nav></header>
   <main id="top">
     <div class="hero wrap">
@@ -74,15 +82,14 @@
       <div class="buttons"><a class="button primary" href="https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.4/Modulez-Player-v2.4-x86_64.AppImage">Download for Linux (2.4)</a><a class="button secondary" href="#features">Explore features</a></div>
       <p class="smallnote">Free and open source · Distributed as an AppImage</p>
       <div class="shot-frame"><div class="shot">
-        <img src="modulez-player-1.8.5.png" alt="Modulez Player 1.8.5 playing FLAC audio with a mixed music and video playlist" onerror="this.hidden=true;this.nextElementSibling.style.display='flex'">
-        <div class="shot-placeholder"><strong>MODULEZ PLAYER</strong><span>Place <code>modulez-player-1.8.5.png</code> beside this page to display the actual application screenshot.</span></div>
-      </div><p class="shot-caption">Modulez Player 1.8.5 — playing a FLAC track (screenshot from an earlier release). <a href="modulez-player-1.8.5.png">View full screenshot</a>.</p></div>
+        <a href="screenshots/2.4/02-Modulez-Player-Album-Art.webp"><img src="screenshots/2.4/02-Modulez-Player-Album-Art.webp" alt="Modulez Player 2.4 playing an MP3 with cover artwork and playlist" width="902" height="756"></a>
+      </div><p class="shot-caption">Modulez Player 2.4 — album artwork and the updated music playlist. <a href="#screenshots">See more screenshots</a>.</p></div>
     </div>
     <section id="features" class="wrap">
       <div class="section-head"><h2>Everything your collection deserves.</h2><p>Explore online archives, play your own collection and listen to live radio.</p></div>
       <div class="features">
-        <article class="feature"><div class="glyph" aria-hidden="true">▶</div><h3>Music and soundtracks</h3><p>Version 2.1 removes the video playback window. Open a video file to listen to its soundtrack with the usual music controls.</p></article>
-        <article class="feature"><div class="glyph" aria-hidden="true">♫</div><h3>Android remote</h3><p>Queue a track or an entire folder from your Linux library. On Linux Mint, repeated folder imports completed without the previously reported freeze. The cause is still unconfirmed.</p></article>
+        <article class="feature"><div class="glyph" aria-hidden="true">▶</div><h3>Music and soundtracks</h3><p>Play tracker music and modern audio formats with album artwork; open video files to listen to their soundtracks.</p></article>
+        <article class="feature"><div class="glyph" aria-hidden="true">♫</div><h3>Android remote</h3><p>Control playback, browse shared folders, queue music and stream audio to your Android phone over your local network.</p></article>
         <article class="feature"><div class="glyph" aria-hidden="true">♫</div><h3>Beatnik RMF playback</h3><p>Play and queue WebTV music, search SoundMusicSys tracks, or open a Headspace album and save its ZIP to Downloads.</p></article>
         <article class="feature"><div class="glyph" aria-hidden="true">♫</div><h3>AdLib playback</h3><p>Enjoy classic DOS FM music through AdPlug with OPL3 emulation and audio export.</p></article>
         <article class="feature"><div class="glyph" aria-hidden="true">♫</div><h3>Browse Music</h3><p>Open Modland, The Mod Archive or AMP from the sidebar, or save your own archive with Add site. Click a track’s download link to play it, or drag the link onto the player to queue it while the current track plays.</p></article>
@@ -97,6 +104,18 @@
         <article class="feature"><div class="glyph" aria-hidden="true">↧</div><h3>More ways to explore</h3><p>Download and play music directly from online archives, manage SoundFonts, explore the HVSC collection and export audio to WAV.</p></article>
       </div>
       <div class="formats" aria-label="Supported music families"><span>MOD / XM / IT / S3M</span><span>Amiga</span><span>SID / PSID / RSID</span><span>ZX Spectrum</span><span>MIDI</span><span>Chiptunes</span><span>AdLib</span><span>Beatnik RMF</span><span>Video soundtracks</span><span>MP3 / FLAC / OGG / WAV</span></div>
+    </section>
+    <!-- modulez-2.4-screenshots -->
+    <section id="screenshots" class="wrap">
+      <div class="section-head"><h2>See Modulez in action.</h2><p>Actual screenshots from Modulez Player 2.4, Modulez Remote 2.4 and Modulez TV 1.0. Select any image to view it at full size.</p></div>
+      <div class="gallery">
+        <figure><a href="screenshots/2.4/01-Modulez-Player-Tracker-Patterns.webp"><img src="screenshots/2.4/01-Modulez-Player-Tracker-Patterns.webp" alt="Modulez Player 2.4 showing XM tracker pattern data and channel scopes" width="902" height="756" loading="lazy" decoding="async"></a><figcaption>Tracker patterns and channel scopes</figcaption></figure>
+        <figure><a href="screenshots/2.4/03-Modulez-Player-MilkDrop.webp"><img src="screenshots/2.4/03-Modulez-Player-MilkDrop.webp" alt="Fullscreen projectM MilkDrop visualization on Linux" width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption>Desktop fullscreen MilkDrop</figcaption></figure>
+        <figure class="gallery-phone"><a href="screenshots/2.4/04-Modulez-Remote-Android.webp"><img src="screenshots/2.4/04-Modulez-Remote-Android.webp" alt="Android phone remote with playback controls, playlist and local address hidden" width="1220" height="2712" loading="lazy" decoding="async"></a><figcaption>Modulez Remote 2.4</figcaption></figure>
+        <figure><a href="screenshots/2.4/07-Modulez-TV-Playback-Menu.webp"><img src="screenshots/2.4/07-Modulez-TV-Playback-Menu.webp" alt="Android TV playback controls and music browsing menu over a visualizer" width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption>Modulez TV 1.0 — Playback menu</figcaption></figure>
+        <figure><a href="screenshots/2.4/05-Modulez-TV-WaveScope.webp"><img src="screenshots/2.4/05-Modulez-TV-WaveScope.webp" alt="Android TV WaveScope radial bars using live player audio" width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption>Modulez TV 1.0 — WaveScope</figcaption></figure>
+        <figure><a href="screenshots/2.4/06-Modulez-TV-MilkDrop.webp"><img src="screenshots/2.4/06-Modulez-TV-MilkDrop.webp" alt="Fullscreen projectM MilkDrop visualization rendered on Android TV" width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption>Modulez TV 1.0 — MilkDrop</figcaption></figure>
+      </div>
     </section>
     <section id="download" class="wrap">
       <div class="download">

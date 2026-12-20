@@ -8,6 +8,10 @@
 - Modulez TV 1.0 with local visualizations.
 - Cream of the Crop preset collection.
 
+<!-- modulez-2.4-gallery-link -->
+
+[View the current screenshot gallery](https://dasteele-ctrl.github.io/modulez-player/#screenshots)
+
 ### Downloads
 
 - [Linux Player 2.4](https://github.com/dasteele-ctrl/xmp-module-player/releases/download/v2.4/Modulez-Player-v2.4-x86_64.AppImage)
